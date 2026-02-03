@@ -1,0 +1,21 @@
+* {
+    font-size: 14px;
+}
+
+.boxone {
+    color: green;
+    border: 1px solid green;
+    background-color: greenyellow;
+}
+
+.boxtwo {
+    color: darkblue;
+    border: 1px solid darkblue;
+    background-color: lightskyblue;
+}
+
+.boxthree {
+    color: orangered;
+    border: 1px solid orangered;
+    background-color: lightgoldenrodyellow;
+}
