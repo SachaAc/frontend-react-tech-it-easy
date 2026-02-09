@@ -17,6 +17,10 @@ p {
     margin-bottom: 20px;
 }
 
+.headerthree {
+    margin: 20px 4% 0;
+}
+
 .headertwo {
     margin: 20px 0;
 }
@@ -76,6 +80,12 @@ p {
     padding: 50px 30px;
 }
 
+.alltvs {
+    display: flex;
+    flex-direction: row;
+    padding: 50px 30px;
+}
+
 .wrapperbutton {
     display: flex;
     flex-direction: row;
@@ -90,6 +100,17 @@ p {
     padding: 0 50px;
 }
 
+.boxfive {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 0 50px;
+}
+
+.details {
+    padding-bottom: 10px;
+}
+
 .tv {
     width: 30%;
 }
@@ -102,6 +123,7 @@ p {
 button {
     margin-right: 30px;
     padding: 5px 10px;
+    border: 1px solid black;
 }
 
 .bestsellername {

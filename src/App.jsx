@@ -5,9 +5,21 @@ import {tobesoldTvs} from "./constants/Tobesoldtvs.js";
 import {bestsellerName} from "./constants/beststellerName.js";
 import {bestsellerPrice} from "./constants/bestsellerPrice.js";
 import {bestsellerScreen} from "./constants/bestsellerScreen.js";
-import {bestSellingTv} from "./constants/inventory.js";
+import {bestSellingTv, inventory} from "./constants/inventory.js";
 import check from './assets/check.png';
 import minus from './assets/minus.png';
+import {allTvs, tvNames} from "./constants/oefenbestand.js";
+import {soldOut} from "./constants/oefenbestand.js";
+import {tvType} from "./constants/oefenbestand.js";
+import {sports} from "./constants/oefenbestand.js";
+import {bigTV} from "./constants/oefenbestand.js";
+import {ambi} from "./constants/oefenbestand.js";
+import {tvBrands} from "./constants/oefenbestand.js";
+import {allTvsOptions} from "./constants/oefenbestand.js";
+import {tvIcons} from "./constants/oefenbestand.js";
+import {mostSold} from "./constants/oefenbestand.js";
+import {cheapest} from "./constants/oefenbestand.js";
+import {bestSport} from "./constants/oefenbestand.js";
 
 
 function App() {
@@ -38,12 +50,25 @@ function App() {
                     </div>
                 </div>
             </div>
-
+            <h2 className="headerthree">Alle tvs</h2>
             <div className="wrapperbutton">
                 <button onClick={() => console.log("Meest verkocht eerst")}>Meest verkocht eerst</button>
                 <button onClick={() => console.log("Goedkoopste eerst")}>Goedkoopste eerst</button>
                 <button onClick={() => console.log("Meest geschikt voor sport eerst")}>Meest geschikt voor sport eerst
                 </button>
+            </div>
+
+            <div className="wrapperbox">
+                {inventory.map((invent) => (
+                    <div key={invent.id} className="alltvs">
+                        <img src={invent.sourceImg} className="tv"/>
+                        <div className="boxfive">
+                            <p className="details">{invent.brand} {invent.name}</p>
+                            <p className="details">€{invent.price}</p>
+                            <p className="details">Available Sizes: {invent.availableSizes.join(' inch | ')} inch</p>
+                            <p className="details">{invent.options[name]}</p>
+                        </div>
+                    </div>))}
             </div>
         </>
     )
