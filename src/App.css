@@ -1,0 +1,136 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+
+p {
+    font-size: 14px;
+}
+
+.headerone {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    margin: 0 4%;
+    margin-bottom: 20px;
+}
+
+.headerthree {
+    margin: 20px 4% 0;
+}
+
+.headertwo {
+    margin: 20px 0;
+}
+
+.wrapperdashboard {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin: 0 4%;
+}
+
+.boxone,
+.boxtwo,
+.boxthree {
+    width: 25%;
+    height: 200px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.number {
+    margin-top: 45px;
+}
+
+.boxone {
+    color: green;
+    border: 1px solid green;
+    background-color: greenyellow;
+}
+
+.boxtwo {
+    color: darkblue;
+    border: 1px solid darkblue;
+    background-color: lightskyblue;
+}
+
+.boxthree {
+    color: orangered;
+    border: 1px solid orangered;
+    background-color: lightgoldenrodyellow;
+}
+
+.wrapperbox {
+    display: flex;
+    flex-direction: column;
+    margin: 0 50px;
+}
+
+.wrappertv {
+    color: black;
+    border: 3px dotted dimgrey;
+    background-color: lightgrey;
+    display: flex;
+    flex-direction: row;
+    padding: 50px 30px;
+}
+
+.alltvs {
+    display: flex;
+    flex-direction: row;
+    padding: 50px 30px;
+}
+
+.wrapperbutton {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    padding: 20px 55px;
+}
+
+.boxfour {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 0 50px;
+}
+
+.boxfive {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 0 50px;
+}
+
+.details {
+    padding-bottom: 10px;
+}
+
+.tv {
+    width: 30%;
+}
+
+.smallimg {
+    width: 10px;
+    margin-left: 5px;
+}
+
+button {
+    margin-right: 30px;
+    padding: 5px 10px;
+    border: 1px solid black;
+}
+
+.bestsellername {
+    font-size: 20px;
+}
+
+.bestsellerprice {
+    font-size: 24px;
+    font-weight: bold;
+}
