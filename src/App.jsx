@@ -66,7 +66,7 @@ function App() {
                             <p className="details">{invent.brand} {invent.name}</p>
                             <p className="details">€{invent.price}</p>
                             <p className="details">Available Sizes: {invent.availableSizes.join(' inch | ')} inch</p>
-                            <p className="details">{invent.options[name]}</p>
+                            <p className="details">{invent.options.map(opt => opt.name).join(" ")}</p>
                         </div>
                     </div>))}
             </div>
